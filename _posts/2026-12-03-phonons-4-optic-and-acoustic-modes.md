@@ -12,7 +12,6 @@ comments: true
 In this post, let's explore optic and acoustic modes. If eigenmodes and lattice vibrations are unfamiliar, please read the following posts first:
 
 - [Vibration Modes](https://oasisforhaanee.github.io/vibration-modes/)
-- [Eigenmodes](https://oasisforhaanee.github.io/eigenmodes/) — an introduction to eigenmodes
 - [Phonons (1): Lattice Vibration](https://oasisforhaanee.github.io/phonons-1-lattice-vibration/) — an introduction to lattice vibrations
 
 Let's begin!
@@ -103,7 +102,7 @@ Plotting these expressions gives the following $\omega$–$k$ dispersion relatio
 
 ![Dispersion](/assets/img/phonons-4-dispersion.png)
 
-The lower, acoustic branch represents $\omega_-(k)$, and the upper, optic branch represents $\omega_+(k)$. Every point on these curves corresponds to an eigenmode. These are the mutually orthogonal modes obtained by diagonalizing the interaction terms.
+The lower blue curve represents $\omega_-(k)$, and the upper red curve represents $\omega_+(k)$. We call the upper red branch the **optic mode** and the lower blue branch the **acoustic mode**. Every point on these curves corresponds to an eigenmode. These are the mutually orthogonal modes obtained by diagonalizing the interaction terms.
 
 ## Why do the branches have this shape?
 
@@ -217,15 +216,43 @@ $$
 \frac{A_2}{A_1}=-\frac{\sqrt{K_1^2+K_2^2+2K_1K_2\cos (ka)}}{\sqrt{K_1^2+K_2^2+2K_1K_2\cos (ka)}\, e^{-i\Delta \phi }}=-e^{i\Delta \phi }=e^{i(\Delta \phi +\pi )}
 $$
 
-This is the same idea as the separation into normal modes that we previously saw for coupled pendulums.
+## Normal modes of coupled pendulums
+
+Looking at this, I thought it was very similar to the separation into normal modes that we discussed for coupled pendulums.
+
+See [Eigenmodes](https://oasisforhaanee.github.io/eigenmodes/) for the earlier explanation of coupled-pendulum normal modes.
 
 ![Coupled pendulum modes](/assets/img/phonons-4-coupled-pendulum-modes.gif)
 
 *The mode with frequency $\omega_1$ (left) and the mode with frequency $\omega_2$ (right).*
 
-Two coupled oscillators give two eigenmodes: an in-phase mode and an out-of-phase mode. At $k=0$ and $k=\pi/a$, the diatomic chain shows those patterns directly. But the springs between unit cells mean that each cell is not an independent system. For intermediate values of $k$, an additional phase difference $\Delta\phi$ appears.
+As discussed in that post, connecting two pendulums with a spring gives two normal modes: an in-phase mode and an out-of-phase mode.
 
-To summarize, we can regard this diatomic system as a periodic array of oscillators, each representing a unit cell, much like a monatomic chain. Inside each cell, the motion separates into in-phase and out-of-phase patterns, just as it does for coupled pendulums. These correspond to the acoustic and optic modes, respectively.
+The diatomic vibration system above can be represented equivalently by the following system:
+
+![Coupled wall model](/assets/img/phonons-4-coupled-wall-model.png)
+
+The walls move with phases that depend on $k$. Below are the optic and acoustic motions at $k=0$. The optic mode clearly shows the out-of-phase motion of the pendulum system, while the acoustic mode shows its in-phase motion.
+
+![Wall optic k zero](/assets/img/phonons-4-wall-optic-k-zero.gif)
+
+*Optic mode at $k=0$.*
+
+![Wall acoustic k zero](/assets/img/phonons-4-wall-acoustic-k-zero.gif)
+
+*Acoustic mode at $k=0$.*
+
+At $k=0$, the behavior matched the pendulum system, but things are a little different when $k$ is nonzero.
+
+Below is the motion of the walls at $k=0.55\pi/a$.
+
+![Wall optic k 055](/assets/img/phonons-4-wall-optic-k-055.gif)
+
+*Optic mode at $k=0.55\pi/a$.*
+
+When $k$ is nonzero, there is also a phase difference between unit cells, so each cell is not a completely independent system. As we derived above, an additional phase difference $\Delta\phi$ appears.
+
+From the perspective of coupled-pendulum modes, we can represent this diatomic vibration as two oscillators moving between walls. Their motion depends on how the walls move, and the system has two eigenvalues corresponding to in-phase and out-of-phase patterns. This appears as two different values of $\omega$ for each $k$.
 
 ## A unit cell containing $N$ atoms
 
@@ -247,10 +274,7 @@ This shows how a periodic material can be analyzed by separating its motion into
 
 ## Group velocity, $v_g$
 
-The propagation of a physical quantity is related to group velocity. For the background, see:
-
-- [Group Velocity](https://oasisforhaanee.github.io/group-velocity/) — the definition of group velocity
-- [Effective Mass](https://oasisforhaanee.github.io/effective-mass/) — why a wave packet's velocity is defined as $d\omega/dk$; see the Extra section
+The propagation of a physical quantity is related to group velocity. For why a wave packet's velocity is defined as $d\omega/dk$, see the Extra section of [Effective Mass](https://oasisforhaanee.github.io/effective-mass/).
 
 Let's compare the group velocities of the acoustic and optic modes.
 
@@ -268,7 +292,19 @@ Why is that?
 
 To understand this, we first need the idea of a wave packet. A wave packet is, quite literally, a bundle of waves. Each individual mode is sinusoidal—more precisely, a plane wave—with a definite period. A plane wave extends throughout space, so by itself it does not show a localized disturbance being carried from one place to another.
 
-Let's look at an acoustic mode close to $k=0$.
+For a wave packet to have a nonzero group velocity, neighboring waves in the superposition must differ in frequency.
+
+For the background, see [Group Velocity](https://oasisforhaanee.github.io/group-velocity/).
+
+As discussed in the group-velocity post, the speed of a wave packet is determined by its envelope. The envelope is described by:
+
+$$
+\cos \left(\frac{\Delta k\cdot x-\Delta w\cdot t}{2}\right)
+$$
+
+The propagation speed of this envelope is $\Delta\omega/\Delta k$. In other words, the larger the change in $\omega$ with $k$ between neighboring waves, the faster the envelope moves.
+
+Let's look at an example: an acoustic mode close to $k=0$.
 
 ![Acoustic eigenmode](/assets/img/phonons-4-acoustic-eigenmode.gif)
 
@@ -278,15 +314,15 @@ Instead of using only this one mode near $k=0$, let's mix in a small contributio
 
 ![Acoustic wavepacket](/assets/img/phonons-4-acoustic-wavepacket.gif)
 
-Now it really looks as though something is being carried along, doesn't it? The green curve is the envelope, and its motion shows the transport of the packet's energy.
+Now it really looks as though something is being carried along, doesn't it? The green curve is the envelope, and its motion shows the transport of the packet's energy. Its propagation speed comes from the change in $\omega$ with $k$ between neighboring waves—that is, the slope $d\omega/dk$ of the dispersion curve.
 
-Now compare this with the optic mode. Its envelope looks like this:
+Now compare this with an optic mode near $k=0$. Its envelope looks like this:
 
 ![Optical wavepacket](/assets/img/phonons-4-optical-wavepacket.gif)
 
-The atoms move quickly, but the envelope stays in place rather than propagating.
+The atoms move quickly, but the envelope barely moves; in fact, it progresses slightly backward. In this case, energy is not being transported.
 
-Lattice vibrations are a major mechanism of heat transport, so a large group velocity means that vibrational energy can travel quickly. Acoustic modes have high group velocities and play a major role in thermal conductivity. Optic modes, by comparison, do not transport energy as effectively.
+Lattice vibrations are a major mechanism of heat transport, so a large group velocity means that vibrational energy can travel quickly. Acoustic modes have high group velocities and play a major role in thermal conductivity. Optic modes, by comparison, tend not to transport energy as effectively.
 
 This suggests why systems with many atoms per unit cell may have lower thermal conductivity. If there are $N$ atoms in a unit cell, there are only three acoustic branches, while the number of optic branches is $3N-3$. The acoustic modes therefore account for a smaller share of all the modes.
 
