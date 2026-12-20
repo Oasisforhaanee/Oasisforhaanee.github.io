@@ -72,7 +72,7 @@ Now substitute the Hamiltonian of the whole system and the total wave function i
 
 $$H=-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)+\dots$$
 
-$$Psi (r)=\sum _i^{\infty }a_i\psi _i(r)$$
+$$\Psi (r)=\sum _i^{\infty }a_i\psi _i(r)$$
 
 $$H\Psi=E\Psi$$
 
@@ -86,7 +86,7 @@ $$=E\left(\dots +a_{j-1}\psi _{j-1}(r)+a_j\psi _j(r)+a_{j+1}\psi _{j+1}(r)+\dots
 
 To use the single-site Schrödinger equation,
 
-$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_l(r)\right)\psi _l(r)=E_0\psi _l(r)$$
+$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_l(r)\right)\psi _l(r)=E_0\psi _l(r)$$
 
 we separate the total potential into $V_j$ and the rest:
 
@@ -104,7 +104,7 @@ $$=\dots +a_{j-1}\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)
 
 For the term multiplied by $a_{j-1}$:
 
-$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j-1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j-1}(r)+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)=\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)$$
+$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j-1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j-1}(r)+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)=\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)$$
 
 For the term multiplied by $a_j$:
 
@@ -112,11 +112,11 @@ $$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _j(
 
 For the term multiplied by $a_{j+1}$:
 
-$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j+1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j+1}(r)+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)=\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)$$
+$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j+1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j+1}(r)+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)=\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)$$
 
 Adding these, the Schrödinger equation for the whole system becomes
 
-$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)+\dots \right)\left(\dots +a_{j-1}\psi _{j-1}(r)+a_j\psi _j(r)+a_{j+1}\psi _{j+1}(r)+\dots \right)$$
+$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)+\dots \right)\left(\dots +a_{j-1}\psi _{j-1}(r)+a_j\psi _j(r)+a_{j+1}\psi _{j+1}(r)+\dots \right)$$
 
 $$=\dots +a_{j-1}\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)+a_j\left(E_0+\Delta V_j(r)\right)\psi _j(r)+a_{j+1}\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)+\dots$$
 
@@ -132,7 +132,7 @@ $$=E\left(\dots +a_{j-1}\langle \psi _l|\psi _{j-1}\rangle+a_j\langle \psi _l|\p
 
 Setting $l=j$ gives
 
-$$dots +a_{j-1}\langle \psi _j|E_0+\Delta V_{j-1}(r)|\psi _{j-1}\rangle +a_j\langle \psi _j|E_0+\Delta V_j(r)|\psi _j\rangle +a_{j+1}\langle \psi _j|E_0+\Delta V_{j+1}(r)|\psi _{j+1}\rangle +\dots$$
+$$\dots +a_{j-1}\langle \psi _j|E_0+\Delta V_{j-1}(r)|\psi _{j-1}\rangle +a_j\langle \psi _j|E_0+\Delta V_j(r)|\psi _j\rangle +a_{j+1}\langle \psi _j|E_0+\Delta V_{j+1}(r)|\psi _{j+1}\rangle +\dots$$
 
 $$=E\left(\dots +a_{j-1}\langle \psi _j|\psi _{j-1}\rangle +a_j\langle \psi _j|\psi _j\rangle +a_{j+1}\langle \psi _j|\psi _{j+1}\rangle +\dots \right)$$
 
