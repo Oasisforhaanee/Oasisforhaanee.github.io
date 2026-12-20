@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Wave Function in a Periodic Potential"
+title: "Wave Functions in a Periodic Potential Using the LCAO Model"
 date: 2026-08-16
 categories: [quantum-mechanics]
-tags: [Periodic Potential, Bloch's Theorem, Energy Band, Wave Function, Linear Combination, Tight Binding, Wave Number, Stationary State]
+tags: [LCAO, Nearly Free Electron Model, Periodic Potential, Bloch's Theorem, Energy Band, Wave Function, Linear Combination, Tight Binding, Wave Number, Stationary State]
 description: "What happens to wave functions and energy when many atoms are arranged periodically — generalizing the two-atom bonding/antibonding split to a chain of potentials, deriving E(k) = E0 + ΔE0 + 2t·cos(ka), and how the phase between neighboring wave functions grows with the wave number k."
 
 usemathjax: true
@@ -12,6 +12,8 @@ permalink: /wave-function-in-periodic-potential/
 
 ---
 
+Hi everyone! The heat has finally let up a little. Hang in there just a bit longer—cooler autumn days are on the way.
+
 Please read the following post first:
 
 [Bonding Orbital and Antibonding Orbital](https://oasisforhaanee.github.io/bonding-and-antibonding-orbitals/)
@@ -19,6 +21,24 @@ Please read the following post first:
 That post showed how the energy splits when two hydrogen atoms come close, and how the wave function forms. This post generalizes that to a system of many atoms arranged periodically.
 
 This material is closely related to Bloch's theorem, covered later, so it is worth reading carefully first.
+
+## The LCAO and NFE models
+
+Before we start, I want to explain why I’m using the **linear combination of atomic orbitals (LCAO)** model here. In LCAO, our basis consists of atomic orbitals centered at the lattice sites. The **nearly free electron (NFE)** model starts from a different basis: the plane waves of a free electron.
+
+Which one should we use? That depends on how tightly the atoms bind the electron. A tightly bound electron behaves much more like an electron in an atomic orbital than a free one. For a weakly bound electron, it makes more sense to start with a free electron and introduce a weak periodic potential.
+
+![A localized orbital in a periodic array of potential wells](/assets/img/lcao-localized.gif)
+
+*When the barriers are higher than the electron’s energy ($V>E$), the wave function stays mostly within one well. This localized, orbital-like behavior makes LCAO a good starting point.*
+
+![A high-energy electron wave extending across multiple wells](/assets/img/nfe-delocalized.gif)
+
+*When the electron’s energy exceeds the barriers ($V<E$), the wave function spreads across the wells. This delocalized state resembles a free-electron wave, so the NFE model is a better fit.*
+
+Even in the tightly bound case, a little tunneling still occurs. This lets orbitals on different sites interact. We call the corresponding term the **hopping term** and denote it by $t$.
+
+Here’s the approximation we’ll make: we’ll keep only hopping between nearest neighbors. For tightly bound electrons, hopping between more distant sites is so small that we’ll set it to zero. Keep this **nearest-neighbor approximation** in mind as we work through the derivation.
 
 ## A system with a periodic potential
 
@@ -50,6 +70,10 @@ Now substitute the Hamiltonian of the whole system and the total wave function i
 
 ### The Schrödinger equation for the whole system
 
+$$H=-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)+\dots$$
+
+$$Psi (r)=\sum _i^{\infty }a_i\psi _i(r)$$
+
 $$H\Psi=E\Psi$$
 
 $$=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\sum _i^{\infty }V_i(r)\right)\sum _i^{\infty }a_i\psi _i(r)=E\sum _i^{\infty }a_i\psi _i(r)$$
@@ -60,7 +84,11 @@ $$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)
 
 $$=E\left(\dots +a_{j-1}\psi _{j-1}(r)+a_j\psi _j(r)+a_{j+1}\psi _{j+1}(r)+\dots \right)$$
 
-To use the individually applied Schrödinger equation, separate the total potential into $V_j$ and the rest:
+To use the single-site Schrödinger equation,
+
+$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_l(r)\right)\psi _l(r)=E_0\psi _l(r)$$
+
+we separate the total potential into $V_j$ and the rest:
 
 $$\Delta V_j(r)=\dots +V_{j-1}(r)+V_{j+1}(r)+\dots$$
 
@@ -76,7 +104,7 @@ $$=\dots +a_{j-1}\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)
 
 For the term multiplied by $a_{j-1}$:
 
-$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j-1}(r)=\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)$$
+$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j-1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j-1}(r)+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)=\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)$$
 
 For the term multiplied by $a_j$:
 
@@ -84,9 +112,11 @@ $$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _j(
 
 For the term multiplied by $a_{j+1}$:
 
-$$\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j+1}(r)=\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)$$
+$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_j(r)+\Delta V_j(r)\right)\psi _{j+1}(r)=\left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+V_{j+1}(r)+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)=\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)$$
 
 Adding these, the Schrödinger equation for the whole system becomes
+
+$$left(-\frac{\hbar ^2}{2m}\frac{d^2}{dr^2}+\dots +V_{j-1}(r)+V_j(r)+V_{j+1}(r)+\dots \right)\left(\dots +a_{j-1}\psi _{j-1}(r)+a_j\psi _j(r)+a_{j+1}\psi _{j+1}(r)+\dots \right)$$
 
 $$=\dots +a_{j-1}\left(E_0+\Delta V_{j-1}(r)\right)\psi _{j-1}(r)+a_j\left(E_0+\Delta V_j(r)\right)\psi _j(r)+a_{j+1}\left(E_0+\Delta V_{j+1}(r)\right)\psi _{j+1}(r)+\dots$$
 
@@ -100,7 +130,17 @@ $$\dots +a_{j-1}\langle \psi _l|E_0+\Delta V_{j-1}(r)|\psi _{j-1}\rangle+a_j\lan
 
 $$=E\left(\dots +a_{j-1}\langle \psi _l|\psi _{j-1}\rangle+a_j\langle \psi _l|\psi _j\rangle+a_{j+1}\langle \psi _l|\psi _{j+1}\rangle+\dots \right)$$
 
-For $l=j$, using the orthogonality condition $\langle \psi_n|\psi_m\rangle=0$ for $n\ne m$:
+Setting $l=j$ gives
+
+$$dots +a_{j-1}\langle \psi _j|E_0+\Delta V_{j-1}(r)|\psi _{j-1}\rangle +a_j\langle \psi _j|E_0+\Delta V_j(r)|\psi _j\rangle +a_{j+1}\langle \psi _j|E_0+\Delta V_{j+1}(r)|\psi _{j+1}\rangle +\dots$$
+
+$$=E\left(\dots +a_{j-1}\langle \psi _j|\psi _{j-1}\rangle +a_j\langle \psi _j|\psi _j\rangle +a_{j+1}\langle \psi _j|\psi _{j+1}\rangle +\dots \right)$$
+
+Recall that we treated orbitals on different sites as orthogonal:
+
+$$\langle \psi _n|\psi _m\rangle =0\ \ \left(n\ne m\right)$$
+
+Applying this condition to both sides gives
 
 $$\dots +a_{j-1}\langle \psi _j|\Delta V_{j-1}(r)|\psi _{j-1}\rangle+a_j\left(E_0+\langle \psi _j|\Delta V_j(r)|\psi _j\rangle\right)+a_{j+1}\langle \psi _j|\Delta V_{j+1}(r)|\psi _{j+1}\rangle+\dots$$
 
@@ -114,9 +154,9 @@ $$\int _{-\infty }^{\infty }\psi _2V_2\psi _1\, dr=t$$
 
 Back then there were only two potentials, so $\Delta V_1=V_2$ and $\Delta V_2=V_1$. Substituting $j=2$:
 
-$$\langle \psi _j|\Delta V_j(r)|\psi _j\rangle=\langle \psi _2|V_1(r)|\psi _2\rangle=\Delta E_0$$
+$$\langle \psi _j|\Delta V_j(r)|\psi _j\rangle =\langle \psi _2|\Delta V_2(r)|\psi _2\rangle =\langle \psi _2|V_1(r)|\psi _2\rangle =\int _{-\infty }^{\infty }\psi _2V_1\psi _2\, dr=\Delta E_0$$
 
-$$\langle \psi _j|\Delta V_{j-1}(r)|\psi _{j-1}\rangle=\langle \psi _2|V_2(r)|\psi _1\rangle=t$$
+$$\langle \psi _j|\Delta V_{j-1}(r)|\psi _{j-1}\rangle =\langle \psi _2|\Delta V_1(r)|\psi _1\rangle =\langle \psi _2|V_2(r)|\psi _1\rangle =\int _{-\infty }^{\infty }\psi _2V_2\psi _1\, dr=t$$
 
 So the equation above is the generalization of the two-potential system, with $\Delta E_0$ and $t$ playing the same roles. Using this, the equation becomes
 
@@ -194,7 +234,9 @@ Where is this applied? The most representative system with a periodic potential 
 
 This concept later developed into energy band theory, now the core theory of semiconductor engineering.
 
-The next post covers Bloch's theorem, the foundation before energy bands.
+In the next post, we’ll cover Bloch’s theorem before moving on to energy bands.
+
+Thanks for sticking with me through this long post. Have a great day!
 
 ---
 
