@@ -9,6 +9,8 @@ usemathjax: true
 comments: true
 ---
 
+Let’s start with a familiar inequality:
+
 $$
 \Delta x\Delta p\ge \frac{\hbar }{2}
 $$
