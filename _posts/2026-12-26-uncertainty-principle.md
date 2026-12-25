@@ -213,7 +213,7 @@ There’s another consequence. For a free electron, the components of the packet
 
 So the uncertainty principle isn’t a limit we’ll get around by building a better measuring instrument. The very waves we need to bring an electron’s position into sharper focus give it a broader range of possible momenta.
 
-Somehow, while I was writing this, Christmas came and went. I hope you all had a lovely Christmas!
+Somehow, while I was writing this, Christmas came and went. I hope you all had a lovely Christmas.
 
 Wishing you a happy New Year in 2027, too!
 
