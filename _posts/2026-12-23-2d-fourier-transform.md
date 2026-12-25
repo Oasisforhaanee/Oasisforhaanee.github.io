@@ -153,9 +153,9 @@ Did you notice that the wave vectors in the labels only show integers? There’s
 
 ![A 100-term reconstruction beside the original surface](/assets/img/ft2d-18.png)
 
-On the left is the graph I got using the 100 basis functions with the largest weights. On the right is the original function.
+On the left is the graph I got using the 100 basis functions with the largest weights. On the right is the original function. You can barely tell the two surfaces apart!
 
-So the very same idea we used for the Fourier series in one dimension works in two dimensions, too.
+Here’s why that matters: we can build up a surface from plane waves in two dimensions just as we built up a signal from sinusoids in the 1D Fourier series.
 
 ## The same surface in k-space
 
