@@ -109,14 +109,32 @@ Here, $\mu$ is the mean and $\sigma$ is the standard deviation. The factor out f
 
 In this example, the particle doesn’t have just one possible position. We’re most likely to find it near the center of the curve, but there’s a chance of finding it farther away, too.
 
-What does this look like in $k$-space? To keep the calculation simple, let’s set $\mu=0$ and take the wave function to be $\psi(x)=\sqrt{P(x)}$. We Fourier transform **the wave function**, then take the squared magnitude of the result to get $P(k)$. Here are the two probability densities:
+What does this look like in $k$-space? Let’s set $\mu=0$ to keep the calculation simple. The **Born rule** tells us that the probability density is the squared magnitude of the wave function:
 
 $$
-P(x)=\frac{1}{\sigma \sqrt{2\pi }}\exp \left(-\frac{x^2}{2\sigma ^2}\right)
+P(x)=\left|\psi(x)\right|^2=\frac{1}{\sigma \sqrt{2\pi }}\exp \left(-\frac{x^2}{2\sigma ^2}\right)
+$$
+
+That gives us the magnitude of $\psi(x)$, but not its phase. For this example, let’s choose the phase to be zero everywhere. Then we can simply take the positive square root:
+
+$$
+\psi(x)=\left(\frac{1}{2\pi\sigma^2}\right)^{1/4}\exp\left(-\frac{x^2}{4\sigma^2}\right)
+$$
+
+Now we Fourier transform **the wave function**, not the probability density. I’ll write the wave function in $k$-space as $\psi(k)$, also denoted by $\phi(k)$:
+
+$$
+\psi(k)\equiv\phi(k)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}\psi(x)e^{-ikx}\,dx
 $$
 
 $$
-P(k)=\frac{2\sigma }{\sqrt{2\pi }}\exp \left(-2\sigma ^2k^2\right)
+\psi(k)=\left(\frac{2\sigma^2}{\pi}\right)^{1/4}\exp\left(-\sigma^2 k^2\right)
+$$
+
+Finally, we apply the Born rule again, this time in $k$-space:
+
+$$
+P(k)=\left|\psi(k)\right|^2=\frac{2\sigma }{\sqrt{2\pi }}\exp \left(-2\sigma ^2k^2\right)
 $$
 
 ![A Gaussian in k-space with the distance from the mean to one standard deviation marked as 1/(2σ)](/assets/img/uncertainty-04.png)
