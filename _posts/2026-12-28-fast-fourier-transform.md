@@ -11,7 +11,7 @@ comments: true
 
 Last time, I wrote about the discrete Fourier transform (DFT). Today I want to look at the fast Fourier transform (FFT) and see how it gets around one drawback of computing the DFT directly.
 
-If you haven’t read the post on the DFT yet, I’d suggest starting there.
+If you haven’t read [The Discrete Fourier Transform (DFT)](/discrete-fourier-transform/) yet, I’d suggest starting there.
 
 ## The fast Fourier transform
 
