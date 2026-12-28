@@ -142,6 +142,8 @@ We have examined electron motion in nearly empty and nearly filled bands. In man
 
 In the conduction band, the largely empty set of states lets electrons behave approximately like free electrons, so electrons are the main charge carriers. In the valence band, most states are filled. Rather than describing the collective motion of all those electrons, we define the few empty states as fictitious particles called holes and describe them as positively charged carriers.
 
-I hope this post helped you understand the concept of a hole a little more deeply. That's all for this post. Thank you for reading!
+I hope this post helped you understand the concept of a hole a little more deeply.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+This concludes the post. Thank you for taking the time to read it in full.
+
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -106,8 +106,8 @@ For the time being, I will focus on electrostatics, so please keep that restrict
 
 In this post, we saw how the relationship between $\mathbf{E}$ and $V$ is expressed through the **negative gradient**. Understanding this connection is important for what comes next, including Maxwell's equations and $\nabla\times\mathbf{E}=0$ in electrostatics.
 
-Thank you for reading, and have a great day!
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -109,6 +109,8 @@ The core idea of the method of Lagrange multipliers—for finding the extrema of
 
 The method has limitations. The points found are only *candidates* for extrema and need not actually be extrema. If a very large number of candidates appear, the computation becomes heavy. Nevertheless, because it isolates a finite set of candidate points from infinitely many possibilities, it is nearly indispensable for constrained optimization problems and is well worth mastering.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -236,6 +236,8 @@ If, however, different orbitals have similar energy and their energy regions ove
 
 As another example, the 3d and 4s orbitals also have very similar energy, so hybridization occurs between them. Elements with this property show unique behavior—these are the transition metals. (Transition metals will be covered in more depth later.)
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

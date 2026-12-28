@@ -140,6 +140,8 @@ The blue graph shows only the real part of $e^{i(kx-\omega t)}$, which moves hel
 
 Complex-plane concepts recur constantly in quantum mechanics and physics under the name of **phase**, so glossing over them without understanding will cause difficulties later. It is worth making sure the material is clear before moving on.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

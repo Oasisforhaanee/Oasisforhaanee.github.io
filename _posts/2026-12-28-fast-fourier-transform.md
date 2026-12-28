@@ -271,6 +271,6 @@ Honestly, when I started studying the FFT, I was hoping I’d come away with som
 
 Still, I was pretty impressed that the symmetry and periodicity of complex exponentials alone could bring the multiplication count all the way down from $N^2$ to $(N/2)\log_2 N$. The FFT is one of the most widely used algorithms today. I think it’s worth taking it apart at least once to see for yourself how it works.
 
-That’s it for today. Thanks for sticking with me through such a long post!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

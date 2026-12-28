@@ -365,6 +365,6 @@ If you'd like to explore the motion of electromagnetic waves in more detail, tak
 
 In this post, we explored the four Maxwell equations and how to obtain their wave solutions. Earlier, we assumed a charge-free vacuum and dropped some terms. In the next post, I'd like to look at what including those terms means physically.
 
-That's all for now. Thank you for reading!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

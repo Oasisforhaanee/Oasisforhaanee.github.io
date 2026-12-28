@@ -282,6 +282,6 @@ To first order, it is as though the wavepacket does not accelerate under the for
 
 In conclusion, effective mass packages the complicated effects of the lattice potential into one quantity, allowing us to describe electron motion under external forces in the familiar Newtonian form: force equals effective mass times acceleration.
 
-That's all for this post. Thank you for reading this long explanation!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

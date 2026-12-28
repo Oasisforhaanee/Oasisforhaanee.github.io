@@ -260,6 +260,8 @@ Assigning wavefunction and potential coefficients to these reciprocal vectors gi
 
 Reciprocal space is an essential concept whenever we study crystals. The equations matter, but understanding what the space represents and why we use it gives much better intuition for further study.
 
-In the next post, I will explore the reciprocal lattices of different crystal structures. That's all for this post. Thank you for reading!
+In the next post, I will explore the reciprocal lattices of different crystal structures.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+This concludes the post. Thank you for taking the time to read it in full.
+
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

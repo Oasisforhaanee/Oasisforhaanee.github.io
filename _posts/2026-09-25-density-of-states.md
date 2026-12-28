@@ -258,6 +258,8 @@ From left to right: three-, two-, and one-dimensional DOS.
 
 We have explored how available states are distributed in energy. In the next post, I will combine DOS with the Fermi–Dirac distribution to explain what it means for electron occupation. DOS appears constantly in solid-state physics, so understanding it now will make the later material much easier to follow.
 
-That's all for this post. Thank you for reading, and enjoy the rest of the Chuseok holiday!
+I hope you enjoy the rest of the Chuseok holiday!
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+This concludes the post. Thank you for taking the time to read it in full.
+
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -90,6 +90,8 @@ This post has covered the Fourier transform between space and wavenumber ($x$–
 
 The key point is that any function $f(x)$ can be expressed as an infinite superposition of simple plane waves ($e^{ikx}$), and the weight (coefficient) of each plane wave can be recovered through the Fourier transform.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

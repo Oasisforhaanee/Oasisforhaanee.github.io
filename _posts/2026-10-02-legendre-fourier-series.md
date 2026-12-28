@@ -332,6 +332,6 @@ See my [inner product and orthogonality of functions post](https://oasisforhaane
 
 As discussed there, functions can be treated as vectors in an infinite-dimensional function space—a Hilbert space. Integrating the product of two real functions gives their inner product, analogous to taking a dot product between vectors. That is why an orthogonal polynomial basis can be used for expansions in much the same way as an orthogonal vector basis.
 
-That's all for this post. Thank you for reading!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

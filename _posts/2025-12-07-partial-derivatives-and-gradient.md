@@ -127,6 +127,8 @@ For a function of two variables, the velocity vector is tangent to the level cur
 
 This post has covered partial derivatives, the chain rule, and the gradient together with its interpretation as the normal to a level set.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -45,6 +45,8 @@ This viewpoint also makes it intuitively clear why $\det(A)$ equals the product 
 
 This post has covered the meaning of eigenvectors and eigenvalues, which are central concepts in linear algebra. Eigenvalues are particularly important in quantum mechanics, where they emerge as the measured values when an operator acts on a state; a solid grasp of them is valuable for anyone studying physics.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

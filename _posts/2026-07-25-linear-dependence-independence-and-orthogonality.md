@@ -68,8 +68,8 @@ If two vectors are linearly independent, they can serve as a basis. A basis is, 
 
 But if a $z$-axis, linearly independent of the existing $xy$-axes, is introduced, three-dimensional space can finally be described, and the $z$-axis joins the basis. The essential condition for a set of vectors to be a basis is linear independence.
 
-That is it for this post. Thank you for reading.
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -136,6 +136,8 @@ For a Fermi energy of 3 eV and a temperature of 1000 K, the original worked exam
 
 The Fermi energy is the fixed reference defined as the highest occupied energy at zero temperature. The Fermi level, or chemical potential, changes with temperature so that the total electron number remains constant. Their difference is often small, which is probably why the terms are easily confused.
 
-I hope this post made both the distinction and its reason clearer. That's all for now. Thank you for reading!
+I hope this post made both the distinction and its reason clearer.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+This concludes the post. Thank you for taking the time to read it in full.
+
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

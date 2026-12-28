@@ -283,6 +283,6 @@ This is not limited to the first-zone boundary. At any $k$, states with the same
 
 In this post, I tried to explain the origin of energy splitting in band structures more fundamentally, through matrix diagonalization and perturbation theory using Taylor expansions. We also saw why the most pronounced splitting occurs in the degenerate regime.
 
-That's all for this post. Thank you for reading!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

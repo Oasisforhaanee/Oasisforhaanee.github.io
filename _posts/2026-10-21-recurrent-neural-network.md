@@ -174,8 +174,8 @@ The correct answer is $(1.01,2.31)^T$, whereas the original $y_2$ was $(0.61,1.3
 
 In the next post, I will explore LSTM, a further development of the RNN model.
 
-Thank you for reading this long post. Have a great day!
-
 Source for the RNN diagrams and discussion: [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/).
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+This concludes the post. Thank you for taking the time to read it in full.
+
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

@@ -209,8 +209,8 @@ When we actually find the eigenmodes, rotation about $x$ does not yield a rotati
 
 The concept of eigenmodes is also used to calculate the specific heat of a solid. Each eigenmode has an associated energy scale, and this differs from mode to mode. It feels a little like the stationary states of the Schrödinger equation. At the same temperature, modes with a larger energy scale are less strongly excited, while those with a smaller energy scale are more strongly excited. I will explore this in detail in the post on the specific heat of solids.
 
-That is all for this post. Thank you for reading through this long discussion!
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

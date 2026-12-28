@@ -250,8 +250,8 @@ $$
 
 This post has covered the basic idea of multipole expansion. I do not feel that I have completely mastered it yet, but we have seen an example of Legendre polynomials serving as an orthogonal basis in a problem expressed in spherical coordinates.
 
-That is it for this post. Thank you for reading.
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

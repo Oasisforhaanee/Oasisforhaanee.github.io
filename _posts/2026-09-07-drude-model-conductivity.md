@@ -166,6 +166,6 @@ $$
 
 With other parameters fixed, the Drude model explains higher conductivity through a larger density of mobile carriers and lower conductivity through fewer carriers. But it is a classical model for a reason: its limitations are clear too. I may discuss them in a future post.
 
-Thank you for reading this long explanation!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

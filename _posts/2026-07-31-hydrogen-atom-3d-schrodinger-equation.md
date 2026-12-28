@@ -309,6 +309,8 @@ $$\psi _{nlm}(r,\theta ,\phi )=(-1)^m\sqrt{\left(\frac{2}{na_0}\right)^3\frac{(n
 
 This expression looks complicated only because it is the general form for all $n$, $l$, and $m$. Drawing the wave functions for individual values of $n$, $l$, and $m$ makes their meaning far clearer. The next post visualizes these formulas and shows what roles $n$, $l$, and $m$ each play.
 
+This concludes the post. Thank you for taking the time to read it in full.
+
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

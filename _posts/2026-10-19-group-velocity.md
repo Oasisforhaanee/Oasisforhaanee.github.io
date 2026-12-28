@@ -92,6 +92,6 @@ $$
 
 Group velocity is defined through the superposition of two or more waves. An electron's motion in a crystal can likewise be described using superposed wave components and Bloch states. Since probability density is related to wavefunction amplitude, the speed of these bundles—the group velocity of an electron wavepacket—is what we interpret as the electron's actual transport velocity.
 
-That's all for this post. Thank you for reading!
+This concludes the post. Thank you for taking the time to read it in full.
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

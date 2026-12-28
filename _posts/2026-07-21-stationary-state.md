@@ -93,8 +93,8 @@ To summarize:
 
 Understanding the third point requires the Fourier transform, which is the subject of a later post.
 
-That is it for this post. Thank you for reading.
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*

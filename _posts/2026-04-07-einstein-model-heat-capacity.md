@@ -153,9 +153,8 @@ Try going through the calculation once yourself, then do not worry about memoriz
 
 At high temperatures, set $x=\hbar\omega/(k_BT)$. Since $e^x\approx1+x$ for small $x$, the result approaches $C_V\approx3Nk_B$, in agreement with the observed high-temperature limit. As mentioned earlier, however, near absolute zero the model disagrees with experiment. The Debye model addresses that limitation; I will discuss it in a later post.
 
-Thank you for reading this long explanation!
-
+This concludes the post. Thank you for taking the time to read it in full.
 
 ---
 
-*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
+*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
