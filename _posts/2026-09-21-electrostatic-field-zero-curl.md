@@ -2,7 +2,7 @@
 layout: post
 title: "Electrostatics: Why the Curl of the Electric Field Is Zero"
 date: 2026-09-21
-categories: [mathematics]
+categories: [electromagnetism]
 tags: ["Electrostatics", "Curl", "Stokes' Theorem"]
 description: "Using the electrostatic potential, path independence, and Stokes' theorem to understand why an electrostatic field has zero curl."
 

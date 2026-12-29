@@ -2,7 +2,7 @@
 layout: post
 title: "Legendre\u2013Fourier Series"
 date: 2026-10-02
-categories: [mathematics]
+categories: [electromagnetism]
 tags: ["Legendre Polynomials", "Orthogonality", "Gram-Schmidt"]
 description: "Deriving Legendre polynomials by power series and Gram\u2013Schmidt orthogonalization, and understanding them as a function-space basis."
 

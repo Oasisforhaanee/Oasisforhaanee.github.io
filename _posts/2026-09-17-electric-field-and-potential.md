@@ -2,7 +2,7 @@
 layout: post
 title: "Electric Field and Potential: E = −∇V"
 date: 2026-09-17T18:10:00+09:00
-categories: [mathematics]
+categories: [electromagnetism]
 tags: [Electromagnetism, Electric Field, Electric Potential, Gradient, Potential Energy, Electrostatics]
 description: "Understanding electric potential as potential energy per unit charge, and why the electrostatic field points in the direction of the negative potential gradient."
 usemathjax: true

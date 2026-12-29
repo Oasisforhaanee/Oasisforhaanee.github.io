@@ -2,7 +2,7 @@
 layout: post
 title: "Multipole Expansion"
 date: 2026-10-07T22:20:01+09:00
-categories: [mathematics]
+categories: [electromagnetism]
 tags: [Multipole Expansion, Electrostatic Potential, Legendre Polynomials, Monopole, Dipole, Quadrupole]
 description: "Expanding an electrostatic potential into monopole, dipole, and quadrupole terms using Legendre polynomials, with a charged-hemisphere example."
 usemathjax: true

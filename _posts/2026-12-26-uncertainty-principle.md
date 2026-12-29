@@ -2,7 +2,7 @@
 layout: post
 title: "The Uncertainty Principle"
 date: 2026-12-26 00:18:06 +0900
-categories: [mathematics]
+categories: [quantum-mechanics]
 tags: [Quantum Mechanics, Uncertainty Principle, Fourier Transform, Gaussian Distribution, Wave Packets]
 description: Why does narrowing an electron’s wave packet broaden its momentum distribution? A look at Heisenberg’s uncertainty principle through standard deviations and Fourier transforms.
 usemathjax: true

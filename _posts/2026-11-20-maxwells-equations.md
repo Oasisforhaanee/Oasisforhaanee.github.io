@@ -2,7 +2,7 @@
 layout: post
 title: "Maxwell's Equations"
 date: 2026-11-20
-categories: [mathematics]
+categories: [electromagnetism]
 tags: [Electromagnetism, Maxwell Equations, Electromagnetic Waves, Eigenmodes]
 description: "Exploring Maxwell's four equations, electromagnetic wave solutions, and their connection to eigenmodes."
 usemathjax: true
