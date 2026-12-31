@@ -43,7 +43,7 @@ Thanks to this experiment, the wave theory of light was almost universally accep
 
 ## Huygens’ principle
 
-Before we analyze the double-slit experiment, let’s take a look at Huygens’ principle.
+Why do we see that pattern of bright and dark bands? Before we analyze the double-slit experiment, let’s take a look at Huygens’ principle.
 
 **Every point on an advancing wavefront acts as a source of new spherical waves that spread out in all directions.**
 
@@ -57,6 +57,8 @@ In the simulation above, each of those points sends out another spherical wave. 
 
 Now let’s use classical physics to analyze the experiment. According to Huygens’ principle, light spreads out in spherical waves after passing through the slits.
 
+As the wave passes through the two narrow openings, each slit acts as a new source of spherical waves.
+
 ![Overlapping crests and troughs spreading from two slits](/assets/img/diffraction-05.gif)
 
 *Each slit acts as a wave source.*
@@ -64,6 +66,20 @@ Now let’s use classical physics to analyze the experiment. According to Huygen
 To trace the paths of the light that reaches a point $P$ on the screen, simply draw a line from each slit to $P$, as shown below.
 
 ![Two paths from the slits to the same point on the screen](/assets/img/diffraction-06.png)
+
+*The paths the two waves take from the slits to $P$.*
+
+Depending on where we choose $P$, the light from one slit may travel farther than the light from the other. We call the difference between those distances the **path difference**. Even if the waves leave the slits in phase, they can arrive at $P$ out of phase.
+
+What does that mean for the brightness at $P$? The relative phase of the two waves changes as we move along the screen. When we add the two waves, the intensity is proportional to the squared magnitude of the resulting field, $\lvert E\rvert^2$. That’s what gives rise to the diffraction pattern.
+
+![Two waves and their sum at three points on the screen](/assets/img/diffraction-09.gif)
+
+*The relative phase varies across the screen. Where the waves add up to a large amplitude, $\lvert E\rvert^2$ is large and the screen is bright. Where the amplitude is small, the screen is dark.*
+
+## Fraunhofer approximation
+
+Now that we’ve seen why the fringes appear, let’s work out the path difference.
 
 Suppose the distance $L$ from the slits to the screen is much greater than the separation $d$ between the slits, so $L \gg d$. In this far-field picture, we use the **Fraunhofer approximation**. We can treat the two rays that leave the slits and arrive at the same point on the screen as nearly parallel.
 
@@ -91,27 +107,29 @@ So the path difference $d\sin\theta$ varies from point to point. That difference
 
 *Blue shows the wave from the upper slit and green the wave from the lower slit. From top to bottom, the phase differences are $\pi$, $0$, and $2\pi/3$.*
 
-Ultimately, the fringes appear because the two waves arrive at different points on the screen with different relative phases. It’s the wave nature of light that makes this possible.
-
 Now let’s see how we can extend this argument to diffraction patterns in general.
 
 ## Diffraction patterns
 
-So far, we’ve applied Huygens’ principle to two slits, treating each as a point source of spherical waves. What if we apply it to **every point across the opening** instead?
+So far, we’ve used Huygens’ principle to treat each slit as a point source of spherical waves. Now imagine removing the plate altogether.
 
-To find the intensity at $P$, we have to add up all the waves that reach it, taking their phases into account. As we saw earlier, the position of $P$ corresponds to an angle $\theta$, so we can write the resulting complex field at $P$ as $E(\theta)$.
+With the double slit, we only had to keep track of the phases of two waves. To find the intensity at $P$ now, we have to add the contributions from every point in the plane where the plate used to be, taking each wave’s phase into account.
 
-![Rays from points across the aperture converging at P](/assets/img/diffraction-10.png)
+![Paths from an unobstructed plane to P, with the extra distance marked in red](/assets/img/diffraction-plane.png)
 
-*The field at $P$ is the superposition of the contributions from all points in the opening, each with its own phase.*
+*The field at $P$ is the superposition of all the waves that reach it from the plane.*
 
-Let’s put the center of the slit at $x=0$. Compare the light that leaves a point a distance $x$ from the center with the light that leaves the center itself. When the two waves reach $P$, we can express both the path difference and the phase difference in terms of $x\sin\theta$. We use the same angle $\theta$ for both paths because we assumed $L \gg d$.
+Let’s set $x=0$ at the center of the plane. Compare the paths from $x$ and from the origin to $P$. The red segment in the diagram shows the path difference:
 
 $$\text{Path difference: }\Delta l=x\sin \theta$$
 
+How do we turn that distance into a phase difference? The wavenumber $k$ tells us how much the phase changes per unit distance, so we multiply the path difference by $k$:
+
 $$\text{Phase difference: }\Delta \phi =kx\sin \theta$$
 
-We can account for the relative phases by adding terms of the form $e^{i\Delta\phi}$. For a continuous distribution of sources, the sum becomes an integral. Suppose a spherical wave originates at every point in the slit plane. We can then write $E(\theta)$ at $P$ as follows.
+We use the same angle $\theta$ for each $x$ because we’re working in the far-field approximation, where we assumed $L \gg d$.
+
+Now let’s add the waves. We can represent their relative phases by terms of the form $e^{i\Delta\phi}$. As we divide the plane into finer and finer intervals, the sum becomes an integral. If every point emits a spherical wave, we can write the resulting field $E(\theta)$ at $P$ as follows, leaving out the common amplitude for simplicity.
 
 ![Geometry of the phase contributions from a continuous plane of sources](/assets/img/diffraction-11.png)
 
@@ -123,37 +141,47 @@ Does that integral look familiar? It’s the Fourier transform!
 
 $$F(k)=\int _{-\infty }^{\infty }f(x)\, e^{-ikx}\, dx$$
 
-In our expression for $E(\theta)$, we have $f(x)=1$, and $k\sin\theta$ takes the place of the frequency variable $k$. In other words, integrating $1\cdot e^{-i(k\sin\theta)x}$ is exactly the same as taking the Fourier transform of the constant function $f(x)=1$ and evaluating it at that frequency.
+That’s the standard Fourier transform with the normalization factor omitted. In our expression for $E(\theta)$, we have $f(x)=1$, and $k\sin\theta$ takes the place of the frequency variable $k$. In other words, integrating $1\cdot e^{-i(k\sin\theta)x}$ gives us the Fourier transform of the constant function $f(x)=1$ evaluated at that frequency.
 
-Why did we use $f(x)=1$? We assumed that every point emits a spherical wave. In other words, there’s no plate blocking any of the light. The entire plane is open.
-
-Here’s the result of the Fourier transform.
+Here’s the result.
 
 ![A single spike in the forward direction and zero elsewhere](/assets/img/diffraction-12.png)
 
-$E(\theta)$ is zero everywhere except at $\theta=0$. With nothing in its way, an incoming plane wave simply continues straight ahead as a plane wave. Look even slightly away from that direction, at any nonzero $\theta$, and all the contributions cancel out. No light reaches you there.
+$E(\theta)$ is zero everywhere except at $\theta=0$. Why? Even if we look just slightly off axis, the path difference $x\sin\theta$ varies with $x$. When we add the waves from the entire plane, they cancel out. At $\theta=0$, every path difference is zero, so all the waves arrive in phase and interfere constructively.
+
+This result comes from applying the Fraunhofer approximation to an infinite plane wave with no plate in its way.
 
 What happens if we put the double slit back in?
 
 Now spherical waves originate only at the positions $x$ where the plate has openings. To describe this mathematically, let’s introduce a function $C(x)$ that equals 1 wherever there’s an opening and 0 wherever the plate blocks the light.
 
-Multiply the integrand by $C(x)$, and all the contributions from the blocked regions automatically drop out. Only the spherical waves from the two slits remain. That gives us the field $E(\theta)$ for the double slit:
-
-$$E(\theta )\propto \int _{-\infty }^{\infty }C\left(x\right)e^{-ikx\sin \theta }\, dx$$
-
 ![Two rectangular openings in the double-slit aperture function](/assets/img/diffraction-13.png)
 
 *$C(x)$ equals 1 only at the openings.*
 
-Once again, the integral is a Fourier transform, this time of $C(x)$. If we take the Fourier transform of $C(x)$ and square its magnitude to get the light intensity, here’s what we get.
+Multiply the integrand by $C(x)$, and all the contributions from the blocked regions automatically drop out. Only the spherical waves from the two slits remain. That gives us the field $E(\theta)$ for the double slit:
+
+$$E(\theta )\propto \int _{-\infty }^{\infty }C\left(x\right)e^{-ikx\sin \theta }\, dx$$
+
+![Only waves from the two openings contribute to the field at P](/assets/img/diffraction-two-openings.png)
+
+Once again, the integral is a Fourier transform, this time of $C(x)$. That means we can predict the diffraction pattern just from the shape of the openings.
+
+First, take the Fourier transform of $C(x)$ to get the combined amplitude $E(\theta)$. Then square its magnitude to get the intensity on the screen: $I(\theta)\propto\lvert E(\theta)\rvert^2$.
+
+![The two rectangular slits and the oscillating amplitude of their Fourier transform](/assets/img/diffraction-amplitude.png)
+
+*Left: the aperture function $C(x)$. Right: its Fourier transform, $E(\theta)$.*
 
 ![Double-slit interference peaks under a broad diffraction envelope](/assets/img/diffraction-14.png)
 
-*Intensity calculated from the Fourier transform of $C(x)$.*
+*The graph of $\lvert E(\theta)\rvert^2$ has the same shape as the double-slit intensity profile we saw earlier.*
 
-It’s the same intensity graph we saw earlier for the double slit!
+![Bright red double-slit fringes fading on either side of the center](/assets/img/diffraction-double-photo.png)
 
-Here’s what that means: **the far-field diffraction pattern is the squared magnitude of the Fourier transform of the function that describes the shape of the opening.**
+*An actual double-slit diffraction pattern (Pusan National University).*
+
+Notice how the bright and dark bands in the photograph match the peaks and minima in the intensity graph.
 
 So whatever shape the slit takes, if we know its aperture function $C(x)$, we can predict its diffraction pattern.
 
@@ -167,19 +195,20 @@ Below is the prediction we get by taking the Fourier transform for a single slit
 
 *A detailed simulation of single-slit diffraction (Northwestern University).*
 
-![Photograph of a bright central red band and weaker bands on either side](/assets/img/diffraction-17.jpg)
+![A bright central band with fainter bands on either side](/assets/img/diffraction-single-photo.png)
 
-*An actual single-slit diffraction pattern (Pusan National University).*
+*An actual single-slit diffraction pattern (Samsung Display Newsroom).*
 
 In this post, we used Huygens’ principle to derive the connection between diffraction patterns and reciprocal space ($k$-space). Both X-ray diffraction (XRD) and the diffraction patterns we see in transmission electron microscopy (TEM) follow from this same principle. That’s why I’d call this one of the most important ideas we’ve covered so far in our discussion of Fourier transforms.
 
-In the next post, I’ll connect what we’ve learned here with the uncertainty principle and look at the double-slit experiment from the perspective of quantum mechanics.
+If I get the chance, I’d like to connect what we’ve learned here with the uncertainty principle and look at the double-slit experiment from the perspective of quantum mechanics.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
 
 ## Image credits
 
+- Double-slit diffraction photograph: Pusan National University, General Physics Laboratory, [“Single Slit and Double Slit Diffraction”](https://gplab.pusan.ac.kr/gplab/44357/subview.do).
 - Single-slit diffraction simulation: Northwestern University, Department of Physics and Astronomy, The Virtual Physics Laboratory, “N-Slit Diffraction.”
-- Single-slit diffraction photograph: Pusan National University, General Physics Laboratory, [“Single Slit and Double Slit Diffraction”](https://gplab.pusan.ac.kr/gplab/44357/subview.do).
+- Single-slit diffraction photograph: [Samsung Display Newsroom](https://news.samsungdisplay.com/17968).

@@ -144,6 +144,6 @@ In the conduction band, the largely empty set of states lets electrons behave ap
 
 I hope this post helped you understand the concept of a hole a little more deeply.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*

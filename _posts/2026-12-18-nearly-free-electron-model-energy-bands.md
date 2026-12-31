@@ -301,6 +301,6 @@ We also saw just how important periodicity is!
 
 I hope everyone enjoys the end of the year and brings 2026 to a happy close.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*

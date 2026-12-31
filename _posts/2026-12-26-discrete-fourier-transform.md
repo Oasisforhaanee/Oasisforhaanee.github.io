@@ -165,9 +165,9 @@ That brings us to $N\times N$, so the work grows with the square of the number o
 
 The **fast Fourier transform (FFT)** cuts that number dramatically. In the [next post on the FFT](/fast-fourier-transform/), we’ll see how it does it.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
 
 For more on inner products, see [The Inner Product and Orthogonality of Functions](/inner-product-and-orthogonality-of-functions/).
 

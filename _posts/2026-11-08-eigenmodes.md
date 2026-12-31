@@ -156,8 +156,6 @@ That is the basic idea of eigenmodes. In the MIT lecture below, Walter Lewin wor
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Ye92jN6FrlU" title="MIT 8.03 Lecture 5: Coupled Oscillators" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
----
-
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*

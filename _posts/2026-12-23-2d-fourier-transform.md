@@ -204,6 +204,6 @@ If you’d like to dig a little deeper into the idea and its applications, take 
 - [The Fourier Transform in Quantum Mechanics](/fourier-transform-in-qm/) — how the Fourier series leads to the Fourier transform and what that means for waves.
 - [The Reciprocal Lattice](/reciprocal-lattice/) — how reciprocal space ($k$-space) relates to the Fourier transform.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*

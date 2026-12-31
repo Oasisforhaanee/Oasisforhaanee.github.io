@@ -127,8 +127,6 @@ $$-\frac{\hbar^2}{2m}\left[\frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\fra
 
 The calculation is genuinely laborious. To be honest, I only worked through the $r$ terms in full and left the $\theta$ and $\phi$ terms to be verified, haha. For anyone who wants to prove it, I recommend working through the equations by hand—doing so once makes the structure clear, even if one never wants to repeat it.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
----
-
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*

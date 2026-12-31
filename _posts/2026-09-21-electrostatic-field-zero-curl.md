@@ -108,6 +108,6 @@ The radial electric vector field of a point charge.
 
 We have explored properties of the electrostatic field, where the charges are stationary. Once charges move and fields vary with time, much more can happen. I will gradually discuss those cases in future posts.
 
-This concludes the post. Thank you for taking the time to read it in full.
+That's all for this post. Thanks for reading.
 
-*This post reflects my own understanding and may contain errors. Questions are always welcome, so please feel free to ask.*
+*This post reflects my own understanding, so there may be errors. Questions are always welcome, so feel free to ask.*
