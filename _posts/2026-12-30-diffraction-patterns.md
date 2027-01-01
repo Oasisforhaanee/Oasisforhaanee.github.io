@@ -153,6 +153,16 @@ This result comes from applying the Fraunhofer approximation to an infinite plan
 
 What happens if we put the double slit back in?
 
+Take a look at the simulation below. On the left, the yellow dots in the two slits are the sources in Huygens’ principle. Each one sends out a spherical wave.
+
+Watch what happens each time a wave reaches $P$. The animation on the left pauses briefly, and a new arrow appears on the complex plane on the right. Each arrow represents the phase factor $e^{i\phi}$ of one wave, where $\phi$ is its phase at $P$. As we add the arrows tip to tail, the red arrow shows their sum. Its final length gives us the amplitude at $P$, and the square of that length tells us how bright the pattern is there.
+
+![Spherical waves reach P one by one as their phase arrows add up on the complex plane](/assets/img/diffraction-double-slit-phasors.gif)
+
+*Spherical waves spreading from the two slits according to Huygens’ principle.*
+
+Let’s write this out mathematically.
+
 Now spherical waves originate only at the positions $x$ where the plate has openings. To describe this mathematically, let’s introduce a function $C(x)$ that equals 1 wherever there’s an opening and 0 wherever the plate blocks the light.
 
 ![Two rectangular openings in the double-slit aperture function](/assets/img/diffraction-13.png)
